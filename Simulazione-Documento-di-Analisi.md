@@ -1,0 +1,1 @@
+Simulazione del documento di analisi
